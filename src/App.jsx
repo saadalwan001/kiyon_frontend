@@ -4,13 +4,11 @@ import AppRoutes from "./routes.jsx";
 function App() {
   return (
     <>
-       <Router>
-        <AppRoutes/>
-        
-       </Router>
-      
+      <Router>
+        <AppRoutes />
+      </Router>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

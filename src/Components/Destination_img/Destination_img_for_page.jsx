@@ -108,7 +108,7 @@ const DesSection = () => {
 
               {/* Title */}
               <h3
-                className="absolute left-5 bottom-5 font-['Playfair_Display'] text-[24px] md:text-[28px] leading-tight text-white z-10
+                className="absolute left-5 bottom-12 font-['Playfair_Display'] text-[24px] md:text-[28px] leading-tight text-white z-10
                            transition-transform duration-300 group-hover:translate-y-[-100px]"
               >
                 {dest.title}
@@ -116,7 +116,7 @@ const DesSection = () => {
 
               {/* Hover Content */}
               <div
-                className="absolute bottom-0 left-0 w-full bg-black/50 text-white p-5 pt-0 transform translate-y-full 
+                className="absolute bottom-0 left-0 w-full bg-black/50 text-white p-3 transform translate-y-full 
                            group-hover:translate-y-0 transition-transform duration-300"
               >
                 <p className="font-['barlow'] text-[16px] leading-[24px] mb-3 text-left line-clamp-3">

@@ -153,7 +153,7 @@ const Admin_Tour_Package = () => {
                   <div className="w-[300px] h-[300px] transition-transform duration-500 hover:scale-105">
                     {pkg.main_image ? (
                       <img
-                        src={`${import.meta.env.VITE_API_URL.replace(
+                        src={`${import.meta.env.VITE_API_BASE_URL.replace(
                           "/api",
                           ""
                         )}${pkg.main_image}`}

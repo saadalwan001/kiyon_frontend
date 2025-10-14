@@ -62,13 +62,30 @@ export default function Admin_Edit_Tour_Package() {
         setAdultGroupPricing(pkg.adult_group_pricing || []);
         setChildGroupPricing(pkg.child_group_pricing || []);
 
+        const getImageUrl = (path) => {
+          if (!path) return "/placeholder-image.jpg"; // fallback if no path
+
+          // If already a full URL, return as is
+          if (path.startsWith("http")) return path;
+
+          const baseUrl = import.meta.env.VITE_API_BASE_URL.replace("/api", "");
+
+          // If the path already starts with /storage, return full URL
+          if (path.startsWith("/storage")) {
+            return `${baseUrl}${path}`;
+          }
+
+          // Otherwise, construct it under /storage/
+          return `${baseUrl}/storage/${path}`;
+        };
+
         // Images
-        setMainImagePreview(pkg.main_image || null);
+        setMainImagePreview(getImageUrl(pkg.main_image));
         setSubImagesPreview([
-          pkg.sub_image1 || null,
-          pkg.sub_image2 || null,
-          pkg.sub_image3 || null,
-          pkg.sub_image4 || null,
+          getImageUrl(pkg.sub_image1),
+          getImageUrl(pkg.sub_image2),
+          getImageUrl(pkg.sub_image3),
+          getImageUrl(pkg.sub_image4),
         ]);
 
         // Items

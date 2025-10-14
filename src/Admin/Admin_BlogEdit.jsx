@@ -39,7 +39,7 @@ export default function AdminBlogEdit() {
         setPublishedDate(blog.publisher_date);
         editorRef.current.innerText = blog.description || "";
         if (blog.img_url) {
-          setImagePreview(`${import.meta.env.VITE_API_URL.replace("/api", "")}${blog.img_url}`);
+          setImagePreview(`${import.meta.env.VITE_API_BASE_URL.replace("/api", "")}${blog.img_url}`);
         }
       } catch (err) {
         console.error(err);

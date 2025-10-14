@@ -60,7 +60,7 @@ const Admin_Attraction_Card = () => {
               <div className="h-56 overflow-hidden flex justify-center items-center mt-[20px]">
                 <div className="w-[300px] h-[300px] transition-transform duration-500 hover:scale-105">
                   <img
-                    src={`${import.meta.env.VITE_API_URL.replace("/api", "")}${att.front_img}`}
+                    src={`${import.meta.env.VITE_API_BASE_URL.replace("/api", "")}${att.front_img}`}
                     alt={att.title}
                     className="w-full h-full object-cover hover:scale-105 duration-300 transition-transform ease-in-out"
                   />

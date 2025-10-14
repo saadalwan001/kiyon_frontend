@@ -48,7 +48,7 @@ import {Link, useNavigate } from "react-router-dom";
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
         {/* === LOGO PLACE === */}
         <Link to="/admin-dashboard" className="flex items-center mr-4">
-          <img src="/about_logo.png" alt="Logo" className="h-12 w-auto" />
+          <img src="/logo.png" alt="Logo" className="h-12 w-auto" />
         </Link>
 
         {/* === DESKTOP NAVIGATION === */}

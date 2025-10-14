@@ -60,7 +60,7 @@ const Admin_Blog_Cards = () => {
               <div className="h-56 overflow-hidden flex justify-center items-center mt-5">
                 <div className="w-[300px] h-[300px] transition-transform duration-500 hover:scale-105">
                   <img
-                    src={`${import.meta.env.VITE_API_URL.replace("/api", "")}${blog.img_url}`}
+                    src={`${import.meta.env.VITE_API_BASE_URL.replace("/api", "")}${blog.img_url}`}
                     alt={blog.title}
                     className="w-full h-full object-cover hover:scale-105 duration-300 transition-transform ease-in-out"
                   />

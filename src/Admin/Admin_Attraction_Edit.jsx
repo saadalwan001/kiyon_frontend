@@ -28,12 +28,12 @@ export default function Admin_EditAttraction() {
         setDescription(data.description || "");
         setFrontImgPreview(
           data.front_img
-            ? `${import.meta.env.VITE_API_URL.replace("/api", "")}${data.front_img}`
+            ? `${import.meta.env.VITE_API_BASE_URL.replace("/api", "")}${data.front_img}`
             : null
         );
         setBackImgPreview(
           data.back_img
-            ? `${import.meta.env.VITE_API_URL.replace("/api", "")}${data.back_img}`
+            ? `${import.meta.env.VITE_API_BASE_URL.replace("/api", "")}${data.back_img}`
             : null
         );
         if (data.tour_packages) setTourPackages(data.tour_packages);

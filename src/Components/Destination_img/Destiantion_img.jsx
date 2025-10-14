@@ -88,10 +88,14 @@ const DesSection = () => {
   const getImageUrl = (imagePath) => {
     if (!imagePath) return "/images/default-destination.jpg";
     if (imagePath.startsWith("http")) return imagePath;
-    return `${
-      import.meta.env.VITE_API_BASE_URL?.replace("/api", "") ||
-      "http://localhost:8000"
-    }${imagePath}`;
+
+    // Extract filename from the storage path
+    const filename = imagePath.split("/").pop();
+    const baseUrl =
+      import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000/api";
+
+    // Use the new image serving route
+    return `${baseUrl}/attraction-image/${filename}`;
   };
 
   // Loading state
